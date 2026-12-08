@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sre-agent-skills",
+  "version": "0.2.0",
+  "description": "Evidence-first SRE and infrastructure agent workflows: one /sre-mode router, shared SRE principles, read-only parallel collectors, adversarial verification, and playbooks for incidents, postmortems, handoffs, alert audits, PRRs, drift, hardening, right-sizing, cost spikes, runbooks, and safe IaC changes.",
+  "author": {
+    "name": "jpena",
+    "url": "https://jpena.dev"
+  },
+  "homepage": "https://github.com/jpenagg/sre-agent-skills",
+  "repository": "https://github.com/jpenagg/sre-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "sre",
+    "infrastructure",
+    "incident-response",
+    "observability",
+    "security",
+    "kubernetes",
+    "terraform",
+    "workflow",
+    "principles"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}
